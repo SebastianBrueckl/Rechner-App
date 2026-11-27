@@ -1,0 +1,7 @@
+type: app
+name: Taschenrechner
+id: rechner
+version: 1.0
+author: ModOS
+description: Wissenschaftlicher Taschenrechner mit Verlauf, Klammern, Winkelmodus DEG/RAD und Ans-Speicher
+icon: =
